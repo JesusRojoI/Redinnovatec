@@ -1,0 +1,572 @@
+{
+  "meta": {
+    "title": "Red Innovatec — Business automation with AI",
+    "description": "Business automation infrastructure powered by AI: request triage, tool integration, and internal process orchestration."
+  },
+  "announcement": {
+    "phone": "+52 55 8421 9036",
+    "email": "support@redinnovatec.com.mx",
+    "hours": "Mon–Fri · 9:00 to 18:00 CDMX"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "process": "How it works",
+    "trust": "Trust",
+    "contact": "Contact",
+    "catalog": "View catalog",
+    "cart": "Cart",
+    "menu": "Open menu",
+    "close": "Close menu"
+  },
+  "language": {
+    "es": "Español",
+    "en": "English",
+    "switch": "Change language"
+  },
+  "common": {
+    "iva": "+ VAT",
+    "mxn": "MXN",
+    "viewDetail": "View details",
+    "addToCart": "Add",
+    "addedToCart": "Added to cart",
+    "quantity": "Quantity",
+    "price": "Price",
+    "subtotal": "Subtotal",
+    "tax": "VAT (16%)",
+    "total": "Total",
+    "securePayment": "Protected payment",
+    "backToShop": "Back to catalog",
+    "loading": "Processing…",
+    "required": "Required field",
+    "email": "Email",
+    "name": "Name",
+    "phone": "Phone",
+    "message": "Message",
+    "send": "Send",
+    "sending": "Sending…",
+    "close": "Close",
+    "remove": "Remove",
+    "edit": "Edit",
+    "learnMore": "Learn more",
+    "taxNote": "Net prices in MXN. VAT (16%) is added at checkout."
+  },
+  "hero": {
+    "eyebrow": "Business automation with AI",
+    "title": "Your operation moves on its own, without losing its order.",
+    "text": "We build the infrastructure that sorts requests, connects your tools, and coordinates internal processes so the business responds with less manual work.",
+    "primary": "Explore services",
+    "secondary": "See how it works",
+    "badges": ["Documented deliverables", "No lock-in", "Protected payments"],
+    "imageAlt": "Team working on a connected operation",
+    "floatingLabel": "System online",
+    "floatingValue": "24 / 7",
+    "floatingText": "Requests sorted and processes running.",
+    "miniLabel": "Time recovered",
+    "miniValue": "−18 h / week",
+    "miniText": "on repetitive tasks",
+    "statLabel": "Connected operation",
+    "statValue": "99.9%",
+    "statText": "visibility across every flow"
+  },
+  "ticker": {
+    "items": [
+      "Request triage",
+      "Tool integration",
+      "Process orchestration",
+      "Protected payments",
+      "Documented deliverables",
+      "Direct support"
+    ]
+  },
+  "capabilities": {
+    "kicker": "What we automate",
+    "title": "Pieces that work together",
+    "lead": "Each service solves one specific part. Start with one and connect the rest as your operation grows.",
+    "items": [
+      {
+        "title": "Replies that never wait",
+        "text": "Routine messages get an instant answer through rules and keywords, with no one behind the screen."
+      },
+      {
+        "title": "An inbox with judgment",
+        "text": "Every incoming request is tagged by type and urgency before it reaches your team."
+      },
+      {
+        "title": "Tools that speak to each other",
+        "text": "CRM, email, and forms share the same record, always current and never duplicated."
+      },
+      {
+        "title": "Prospects with intent",
+        "text": "Only opportunities with real buying potential move on to the sales team."
+      },
+      {
+        "title": "Tasks that remember themselves",
+        "text": "Scheduled alerts keep the team current and prevent forgotten loose ends."
+      },
+      {
+        "title": "Processes that keep moving",
+        "text": "Internal workflows run in a coordinated, automated, and traceable way."
+      }
+    ]
+  },
+  "flow": {
+    "kicker": "Information that flows",
+    "title": "One language for all your systems",
+    "text": "We connect CRM, email, forms, and channels into a single operation. The record updates everywhere, with no manual entry or duplicate records.",
+    "bullets": [
+      "Integration of 2 to 4 platforms per project",
+      "Field mapping and automatic data flow",
+      "Integration architecture document included"
+    ],
+    "noteLabel": "No duplication",
+    "noteText": "Information synchronized across systems",
+    "imageAlt": "Real-time operations data dashboard"
+  },
+  "process": {
+    "kicker": "How it works",
+    "title": "Four steps between the message and the action",
+    "lead": "Hover or tap each stage to see what happens inside the system.",
+    "steps": [
+      {
+        "title": "Capture",
+        "text": "The system receives messages and requests from every channel in one place."
+      },
+      {
+        "title": "Triage",
+        "text": "Each entry is categorized and prioritized by rules: sales, support, urgent."
+      },
+      {
+        "title": "Orchestration",
+        "text": "The logic decides the reply or workflow and triggers the right action."
+      },
+      {
+        "title": "Operation",
+        "text": "Tasks run, systems synchronize, and the result is documented."
+      }
+    ],
+    "hint": "Select a stage"
+  },
+  "team": {
+    "kicker": "Less manual work",
+    "title": "Human judgment, automatic execution",
+    "text": "Reminders, follow-ups, and internal processes run on their own. Your people stop chasing tasks and focus on the work that truly needs human judgment.",
+    "bullets": [
+      "Recurring alerts and tasks that prevent oversights",
+      "Replies triggered by customer behavior",
+      "Operations manual and control panel included"
+    ],
+    "badge": "Your team gets its focus back",
+    "imageAlt": "Team coordinating internal processes",
+    "miniLabel": "Active workflows",
+    "miniValue": "Operation in order"
+  },
+  "recommender": {
+    "kicker": "Find your starting point",
+    "title": "Choose the right size to get started",
+    "lead": "Adjust the complexity of your operation and we will show you the matching service. You decide the scope, with no commitment.",
+    "bullets": [
+      "From a single automatic reply",
+      "To a complete operations core"
+    ],
+    "levelLabel": "Operation level",
+    "levels": ["Essential", "Operational", "Comprehensive"],
+    "recommended": "Suggested service",
+    "cta": "View this service",
+    "hint": "Adjust the level to see another recommendation"
+  },
+  "catalog": {
+    "kicker": "Service catalog",
+    "title": "Eleven paths, one delivery standard",
+    "lead": "Net prices in Mexican pesos. VAT (16%) is added at checkout. Every service includes a defined scope and deliverables.",
+    "viewAll": "View full catalog"
+  },
+  "trust": {
+    "kicker": "Why Red Innovatec",
+    "title": "What you can verify before hiring",
+    "lead": "No fine print: scope, deliverables, and conditions are visible from the first click.",
+    "stats": [
+      { "value": "10", "label": "Services with a defined scope and deliverable" },
+      { "value": "2–4", "label": "Platforms integrated per synchronization project" },
+      { "value": "100%", "label": "Technical documentation included with every system" }
+    ],
+    "cards": [
+      {
+        "title": "Protected payment",
+        "text": "Visa and Mastercard transactions through Etomin's secure gateway."
+      },
+      {
+        "title": "Clear deliverables",
+        "text": "Every service states what you receive before you hire. No ambiguity."
+      },
+      {
+        "title": "Transparent refunds",
+        "text": "Cancellation and refund conditions are published and easy to find."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Start with the bottleneck that weighs the most",
+    "text": "Choose a service from the catalog and receive it documented and ready to operate. As you grow, connect it with the rest.",
+    "primary": "View service catalog",
+    "secondary": "Talk to a specialist",
+    "quoteTitle": "Already have a quote from us?",
+    "quoteText": "If we sent you a plan with its ID and amount, you can pay it online without writing to us again.",
+    "quoteCta": "Pay quote"
+  },
+  "contact": {
+    "kicker": "Contact",
+    "title": "Tell us which process you want to free up",
+    "lead": "Write to us and a specialist will reply within one business day with a concrete recommendation.",
+    "emailLabel": "Email us",
+    "phoneLabel": "Call us",
+    "hoursLabel": "Hours",
+    "formTitle": "Tell us about your operation",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "you@company.com",
+    "phonePlaceholder": "55 0000 0000",
+    "companyPlaceholder": "Company (optional)",
+    "messagePlaceholder": "Which process would you like to automate?",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "success": "We will contact you within one business day with a concrete recommendation.",
+    "successTitle": "Message sent",
+    "error": "We could not send your message. Try again or email us directly.",
+    "privacyNote": "By submitting you accept our privacy notice."
+  },
+  "footer": {
+    "description": "Business automation infrastructure powered by AI: request triage, tool integration, and internal process orchestration. Every service is delivered documented and ready to operate.",
+    "servicesTitle": "Services",
+    "legalTitle": "Legal",
+    "contactTitle": "Contact",
+    "catalog": "Full catalog",
+    "process": "How it works",
+    "trust": "Trust signals",
+    "contact": "Contact",
+    "privacy": "Privacy Notice",
+    "terms": "Terms and Conditions",
+    "refunds": "Refund Policy",
+    "copyright": "© 2026 Red Innovatec — Business Automation with AI. Prices in MXN, VAT not included.",
+    "payments": "Protected payments",
+    "made": "Mexico City"
+  },
+  "shop": {
+    "title": "Service catalog",
+    "lead": "Eleven business automation systems powered by AI. Net prices in MXN; VAT (16%) is added at checkout.",
+    "showing": "Showing all 11 results",
+    "sort": "Sort by",
+    "sortDefault": "Default order",
+    "sortPriceAsc": "Price: low to high",
+    "sortPriceDesc": "Price: high to low",
+    "sortName": "Name A–Z",
+    "empty": "We found no services for that criteria."
+  },
+  "product": {
+    "breadcrumb": "Catalog",
+    "category": "Business automation",
+    "descriptionTitle": "Description",
+    "deliverablesTitle": "Deliverables",
+    "resultTitle": "Result",
+    "relatedTitle": "Related products",
+    "quantity": "Quantity",
+    "add": "Add to cart",
+    "adding": "Adding…",
+    "added": "Product added to cart",
+    "note": "You will receive the documentation and support described in the service scope.",
+    "secure": "Purchase protected by Etomin.",
+    "net": "Net price + VAT",
+    "level": "Level",
+    "quoteNote": "This service is quoted individually. If you already received a proposal, you can pay it online with its ID and amount.",
+    "customPrice": "Custom"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty.",
+    "emptyCta": "Back to catalog",
+    "product": "Product",
+    "price": "Price",
+    "qty": "Quantity",
+    "total": "Total",
+    "remove": "Remove",
+    "subtotal": "Subtotal",
+    "tax": "VAT (16%)",
+    "totalDue": "Total due",
+    "checkout": "Continue to payment",
+    "continue": "Keep exploring",
+    "clear": "Clear cart",
+    "netNote": "Prices are net. VAT is calculated at checkout.",
+    "summary": "Order summary",
+    "quoteItem": "Quote",
+    "quoteNote": "Quote payment",
+    "itemsCount": "items"
+  },
+  "checkout": {
+    "title": "Complete your purchase",
+    "subtitle": "Enter your details and pay by card through Etomin.",
+    "contactTitle": "Contact details",
+    "billingTitle": "Billing details",
+    "cardTitle": "Credit or debit card",
+    "summaryTitle": "Your order",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "address2": "Address (continued)",
+    "city": "City",
+    "state": "State",
+    "postal": "Postal code",
+    "country": "Country",
+    "countryMX": "Mexico",
+    "company": "Company (optional)",
+    "cardName": "Name on card",
+    "cardNumber": "Card number",
+    "expiry": "Expiry (MM/YY)",
+    "cvv": "CVC",
+    "cardNamePlaceholder": "As it appears on the card",
+    "cardNumberPlaceholder": "0000 0000 0000 0000",
+    "expiryPlaceholder": "MM/YY",
+    "cvvPlaceholder": "123",
+    "pay": "Place order",
+    "paying": "Processing payment…",
+    "secure": "Secure connection · Etomin",
+    "terms": "By continuing you accept the terms and refund policy.",
+    "quoteSummary": "Quote",
+    "editCart": "Edit cart",
+    "emptyCart": "There are no products in the cart.",
+    "emptyCta": "Go to catalog",
+    "cardNote": "We do not store your card details.",
+    "errorPayment": "We could not process the payment. Check the details or try another card.",
+    "errorFields": "Check the highlighted fields.",
+    "errorAmount": "The total must be greater than zero.",
+    "errorConfig": "Online payment is unavailable right now. Write to support@redinnovatec.com.mx and we will sort it out with you.",
+    "successRedirect": "Payment approved. Preparing your confirmation…",
+    "quoteRef": "Quote ID",
+    "amount": "Amount",
+    "iva": "VAT (16%)",
+    "total": "Total due",
+    "stepData": "Details",
+    "stepPayment": "Payment",
+    "stepDone": "Confirmation"
+  },
+  "quote": {
+    "eyebrow": "Payment",
+    "title": "Pay your quote",
+    "lead": "Have we prepared your proposal together? Enter the quote ID and the agreed amount to pay it securely.",
+    "steps": [
+      "Enter the quote ID we sent you by email.",
+      "Enter the agreed amount exactly as it appears in your proposal.",
+      "Continue to secure payment and receive your receipt instantly."
+    ],
+    "name": "Name",
+    "email": "Email",
+    "quoteId": "Quote ID",
+    "amount": "Amount to pay (MXN)",
+    "namePlaceholder": "Your full name",
+    "emailPlaceholder": "you@company.com",
+    "quoteIdPlaceholder": "COT-0000",
+    "amountPlaceholder": "0.00",
+    "amountNote": "The amount you enter does not include VAT. The 16% Value Added Tax is added when the payment is processed.",
+    "continue": "Continue to payment",
+    "back": "Back to home",
+    "errorFields": "Complete every field with an amount greater than zero."
+  },
+  "success": {
+    "title": "Payment received",
+    "text": "Your order was processed and the receipt is on its way.",
+    "order": "Reference",
+    "date": "Date",
+    "total": "Total paid",
+    "email": "Email",
+    "note": "We sent your confirmation by email. A specialist will contact you to coordinate delivery.",
+    "back": "Back to home",
+    "shop": "Keep exploring",
+    "pending": "We found no recent order",
+    "pendingText": "If you just paid, check your confirmation email. You can also return to the catalog to start a purchase.",
+    "pendingCta": "Go to catalog"
+  },
+  "legal": {
+    "updated": "Last updated: December 3, 2026.",
+    "privacy": {
+      "title": "Privacy Notice",
+      "intro": "At Red Innovatec — Business Automation with AI we protect the personal data of those who hire our automation services. This notice is issued in compliance with Mexico's Federal Law on the Protection of Personal Data Held by Private Parties.",
+      "sections": [
+        {
+          "heading": "Data controller",
+          "body": [
+            "Red Innovatec, with address at Av. Insurgentes Sur 1602, Floor 9, Col. Crédito Constructor, Benito Juárez, 03940, Mexico City, is responsible for processing your personal data. For any related matter you may write to support@redinnovatec.com.mx."
+          ]
+        },
+        {
+          "heading": "Data we collect",
+          "body": [
+            "We collect identification and contact data such as name, email, and phone; tax data for CFDI invoicing; and the information required to design and deliver the contracted service."
+          ]
+        },
+        {
+          "heading": "Purposes",
+          "body": [
+            "We use your data to provide and follow up on contracted services, issue tax receipts, offer support, and, where applicable, send information about our services. We do not process your data for other purposes without your consent."
+          ]
+        },
+        {
+          "heading": "Transfers",
+          "body": [
+            "We do not transfer your data to third parties without your consent, except for transfers required by law or those necessary to process payments through our payment gateway."
+          ]
+        },
+        {
+          "heading": "ARCO rights",
+          "body": [
+            "You may exercise your rights of Access, Rectification, Cancellation, or Opposition, as well as withdraw your consent, by sending a request to support@redinnovatec.com.mx."
+          ]
+        },
+        {
+          "heading": "Changes to this notice",
+          "body": [
+            "Any modification to this Privacy Notice will be published on this same page."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms and Conditions",
+      "intro": "These terms govern the contracting of services offered by Red Innovatec through this site. By making a purchase, you accept these conditions.",
+      "sections": [
+        {
+          "heading": "Purpose",
+          "body": [
+            "Red Innovatec sells business automation services powered by artificial intelligence. Each published service describes its scope and included deliverables. They are digital and consulting products; they do not involve physical shipping."
+          ]
+        },
+        {
+          "heading": "Prices and taxes",
+          "body": [
+            "Prices are shown in Mexican pesos (MXN) as net amounts. Value Added Tax (VAT) of 16% is added at checkout. The tax receipt is issued with the information provided by the customer."
+          ]
+        },
+        {
+          "heading": "Purchase and payment process",
+          "body": [
+            "Payment is processed through a secure gateway. Contracting is considered confirmed once the corresponding payment is received. Red Innovatec may cancel orders showing signs of fraud or incorrect information."
+          ]
+        },
+        {
+          "heading": "Service delivery",
+          "body": [
+            "Once payment is confirmed, Red Innovatec will contact the customer to begin implementation and define delivery times for the deliverables described in each service."
+          ]
+        },
+        {
+          "heading": "Customer obligations",
+          "body": [
+            "The customer agrees to provide the information and access necessary for proper service delivery. Delays caused by missing information are not attributable to Red Innovatec."
+          ]
+        },
+        {
+          "heading": "Intellectual property",
+          "body": [
+            "The configurations, workflows, and documentation delivered are licensed to the customer for their use. Red Innovatec's methodology and proprietary tools remain its intellectual property."
+          ]
+        },
+        {
+          "heading": "Limitation of liability",
+          "body": [
+            "Red Innovatec is not liable for indirect damages arising from the use of delivered systems once they have been transferred to and operated by the customer."
+          ]
+        },
+        {
+          "heading": "Refunds",
+          "body": [
+            "Cancellation and refund conditions are governed by the Refund Policy published on this site."
+          ]
+        },
+        {
+          "heading": "Contact",
+          "body": [
+            "Questions about these terms: support@redinnovatec.com.mx · +52 55 8421 9036."
+          ]
+        }
+      ]
+    },
+    "refunds": {
+      "title": "Refund Policy",
+      "intro": "At Red Innovatec we aim for every service to meet its published scope. This policy describes cancellation and refund conditions.",
+      "sections": [
+        {
+          "heading": "Nature of the services",
+          "body": [
+            "Our services are custom automation consulting and implementation. Because this is personalized work, refunds depend on project progress at the time of the request."
+          ]
+        },
+        {
+          "heading": "Cancellation before work begins",
+          "body": [
+            "If you request cancellation before we begin implementation work, we refund 100% of the amount paid."
+          ]
+        },
+        {
+          "heading": "Cancellation with work in progress",
+          "body": [
+            "Up to 25% progress: 75% refund.",
+            "Between 25% and 50% progress: 50% refund.",
+            "More than 50% progress: no refund applies, as the deliverable is in final production.",
+            "Progress is determined based on the deliverables defined for the contracted service."
+          ]
+        },
+        {
+          "heading": "Delivered services",
+          "body": [
+            "Once a service has been delivered and accepted, refunds do not apply. If you find that a deliverable does not match its description, you have 7 calendar days to report it and we will correct it at no cost."
+          ]
+        },
+        {
+          "heading": "How to request a refund",
+          "body": [
+            "Send your request to support@redinnovatec.com.mx with the order number and reason. We will respond within a maximum of 5 business days. Refunds are issued through the same payment method used."
+          ]
+        }
+      ]
+    }
+  },
+  "emails": {
+    "contactAdminSubject": "[FWD] New contact message — Red Innovatec",
+    "contactClientSubject": "Message received — Red Innovatec",
+    "contactClientTitle": "Message received",
+    "contactClientText": "Thank you for writing to us. A specialist will reply within one business day.",
+    "contactAdminTitle": "New contact message",
+    "purchaseClientSubject": "Purchase confirmed — Red Innovatec",
+    "purchaseAdminSubject": "[FWD] New purchase — Red Innovatec",
+    "purchaseClientTitle": "Purchase confirmed",
+    "purchaseAdminTitle": "New purchase",
+    "purchaseText": "We received your payment and will begin coordinating delivery.",
+    "orderSummary": "Order summary",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "tax": "VAT (16%)",
+    "transaction": "Transaction",
+    "customer": "Customer",
+    "date": "Date",
+    "greeting": "Hello",
+    "thanks": "Thank you for trusting Red Innovatec.",
+    "quote": "Quote",
+    "items": "Products",
+    "footer": "Red Innovatec · Business automation with AI",
+    "fields": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "company": "Company",
+      "message": "Message"
+    }
+  },
+  "errors": {
+    "generic": "An unexpected error occurred. Please try again.",
+    "network": "We could not reach the server. Check your connection.",
+    "invalidEmail": "Enter a valid email address.",
+    "invalidCard": "The card number is not valid.",
+    "invalidExpiry": "The expiry date is not valid.",
+    "invalidCvv": "The CVC must be 3 or 4 digits.",
+    "required": "Complete this field."
+  }
+}

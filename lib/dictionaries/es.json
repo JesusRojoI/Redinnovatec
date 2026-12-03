@@ -1,0 +1,572 @@
+{
+  "meta": {
+    "title": "Red Innovatec — Automatización empresarial con IA",
+    "description": "Infraestructura de automatización empresarial con IA: clasificación de solicitudes, integración de herramientas y orquestación de procesos internos."
+  },
+  "announcement": {
+    "phone": "+52 55 8421 9036",
+    "email": "support@redinnovatec.com.mx",
+    "hours": "Lun–Vie · 9:00 a 18:00 CDMX"
+  },
+  "nav": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "process": "Cómo opera",
+    "trust": "Confianza",
+    "contact": "Contacto",
+    "catalog": "Ver catálogo",
+    "cart": "Carrito",
+    "menu": "Abrir menú",
+    "close": "Cerrar menú"
+  },
+  "language": {
+    "es": "Español",
+    "en": "English",
+    "switch": "Cambiar idioma"
+  },
+  "common": {
+    "iva": "+ IVA",
+    "mxn": "MXN",
+    "viewDetail": "Ver detalle",
+    "addToCart": "Agregar",
+    "addedToCart": "Agregado al carrito",
+    "quantity": "Cantidad",
+    "price": "Precio",
+    "subtotal": "Subtotal",
+    "tax": "IVA (16%)",
+    "total": "Total",
+    "securePayment": "Pago protegido",
+    "backToShop": "Volver al catálogo",
+    "loading": "Procesando…",
+    "required": "Campo obligatorio",
+    "email": "Correo electrónico",
+    "name": "Nombre",
+    "phone": "Teléfono",
+    "message": "Mensaje",
+    "send": "Enviar",
+    "sending": "Enviando…",
+    "close": "Cerrar",
+    "remove": "Quitar",
+    "edit": "Editar",
+    "learnMore": "Conocer más",
+    "taxNote": "Precios netos en MXN. El IVA (16%) se agrega en el checkout."
+  },
+  "hero": {
+    "eyebrow": "Automatización empresarial con IA",
+    "title": "Tu operación avanza sola, sin perder el orden.",
+    "text": "Creamos la infraestructura que ordena solicitudes, enlaza tus herramientas y coordina procesos internos para que el negocio responda con menos trabajo manual.",
+    "primary": "Explorar servicios",
+    "secondary": "Así funciona",
+    "badges": ["Entregables documentados", "Sin permanencia", "Pagos protegidos"],
+    "imageAlt": "Equipo trabajando en una operación conectada",
+    "floatingLabel": "Sistema en línea",
+    "floatingValue": "24 / 7",
+    "floatingText": "Solicitudes ordenadas y procesos activos.",
+    "miniLabel": "Tiempo recuperado",
+    "miniValue": "−18 h / semana",
+    "miniText": "en tareas repetitivas",
+    "statLabel": "Operación conectada",
+    "statValue": "99.9%",
+    "statText": "visibilidad de cada flujo"
+  },
+  "ticker": {
+    "items": [
+      "Clasificación de solicitudes",
+      "Integración de herramientas",
+      "Orquestación de procesos",
+      "Pagos protegidos",
+      "Entregables documentados",
+      "Soporte directo"
+    ]
+  },
+  "capabilities": {
+    "kicker": "Qué automatizamos",
+    "title": "Piezas que trabajan en conjunto",
+    "lead": "Cada servicio resuelve una parte concreta. Empiezas por una y las conectas conforme la operación crece.",
+    "items": [
+      {
+        "title": "Respuestas que no esperan",
+        "text": "Los mensajes repetitivos reciben contestación inmediata mediante reglas y palabras clave, sin una persona detrás."
+      },
+      {
+        "title": "Bandeja con criterio",
+        "text": "Cada solicitud entrante se etiqueta por tipo y urgencia antes de llegar a tu equipo."
+      },
+      {
+        "title": "Herramientas conectadas",
+        "text": "CRM, correo y formularios comparten el mismo dato, siempre vigente y sin duplicados."
+      },
+      {
+        "title": "Prospectos con intención",
+        "text": "Solo las oportunidades con posibilidades reales de compra pasan al equipo de ventas."
+      },
+      {
+        "title": "Tareas que se recuerdan solas",
+        "text": "Avisos programados que mantienen al equipo al día y evitan pendientes olvidados."
+      },
+      {
+        "title": "Procesos que avanzan",
+        "text": "Los flujos internos se ejecutan de forma coordinada, automática y trazable."
+      }
+    ]
+  },
+  "flow": {
+    "kicker": "Información que fluye",
+    "title": "Un solo idioma para todos tus sistemas",
+    "text": "Enlazamos CRM, correo, formularios y canales dentro de una misma operación. El dato se actualiza en todos lados, sin capturas a mano ni registros repetidos.",
+    "bullets": [
+      "Integración de 2 a 4 plataformas por proyecto",
+      "Mapeo de campos y flujo de datos automático",
+      "Documento de arquitectura incluido"
+    ],
+    "noteLabel": "Sin duplicidad",
+    "noteText": "Información sincronizada entre sistemas",
+    "imageAlt": "Panel de datos operativos en tiempo real"
+  },
+  "process": {
+    "kicker": "Cómo opera",
+    "title": "Cuatro pasos entre el mensaje y la acción",
+    "lead": "Pasa el cursor o toca cada etapa para ver qué ocurre dentro del sistema.",
+    "steps": [
+      {
+        "title": "Captura",
+        "text": "El sistema recibe mensajes y solicitudes desde todos tus canales en un solo punto."
+      },
+      {
+        "title": "Clasificación",
+        "text": "Cada entrada se categoriza y prioriza por reglas: ventas, soporte, urgente."
+      },
+      {
+        "title": "Orquestación",
+        "text": "La lógica decide la respuesta o el flujo y dispara la acción correspondiente."
+      },
+      {
+        "title": "Operación",
+        "text": "Las tareas se ejecutan, los sistemas se sincronizan y el resultado queda documentado."
+      }
+    ],
+    "hint": "Selecciona una etapa"
+  },
+  "team": {
+    "kicker": "Menos tareas manuales",
+    "title": "Criterio humano, ejecución automática",
+    "text": "Recordatorios, seguimientos y procesos internos corren solos. Tu gente deja de perseguir pendientes y se concentra en lo que sí necesita criterio humano.",
+    "bullets": [
+      "Alertas y tareas recurrentes que evitan olvidos",
+      "Respuestas activadas por el comportamiento del cliente",
+      "Manual operativo y panel de control entregados"
+    ],
+    "badge": "Tu equipo recupera foco",
+    "imageAlt": "Equipo coordinando procesos internos",
+    "miniLabel": "Flujos activos",
+    "miniValue": "Operación en orden"
+  },
+  "recommender": {
+    "kicker": "Encuentra tu punto de partida",
+    "title": "Elige el tamaño correcto para empezar",
+    "lead": "Ajusta el nivel de complejidad de tu operación y te mostramos el servicio que corresponde. Tú decides el alcance, sin compromiso.",
+    "bullets": [
+      "Desde una respuesta automática puntual",
+      "Hasta un núcleo de operación completo"
+    ],
+    "levelLabel": "Nivel de operación",
+    "levels": ["Esencial", "Operativo", "Integral"],
+    "recommended": "Servicio sugerido",
+    "cta": "Ver este servicio",
+    "hint": "Ajusta el nivel para ver otra recomendación"
+  },
+  "catalog": {
+    "kicker": "Catálogo de servicios",
+    "title": "Once rutas, una misma forma de entregar",
+    "lead": "Precios netos en pesos mexicanos. El IVA (16%) se agrega en el checkout. Cada servicio incluye alcance y entregables definidos.",
+    "viewAll": "Ver catálogo completo"
+  },
+  "trust": {
+    "kicker": "Por qué Red Innovatec",
+    "title": "Lo que puedes comprobar antes de contratar",
+    "lead": "Sin letras pequeñas: alcance, entregables y condiciones visibles desde el primer clic.",
+    "stats": [
+      { "value": "10", "label": "Servicios con alcance y entregable definidos" },
+      { "value": "2–4", "label": "Plataformas integradas por proyecto de sincronización" },
+      { "value": "100%", "label": "Documentación técnica incluida en cada sistema" }
+    ],
+    "cards": [
+      {
+        "title": "Pago protegido",
+        "text": "Transacciones con Visa y Mastercard a través de la pasarela segura de Etomin."
+      },
+      {
+        "title": "Entregables claros",
+        "text": "Cada servicio describe qué recibes antes de contratar. Sin ambigüedad."
+      },
+      {
+        "title": "Reembolsos transparentes",
+        "text": "Las condiciones de cancelación y reembolso están publicadas y a la vista."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Empieza por el cuello de botella que más pesa",
+    "text": "Elige un servicio del catálogo y recíbelo documentado, listo para operar. Cuando crezcas, lo conectas con el resto.",
+    "primary": "Ver catálogo de servicios",
+    "secondary": "Hablar con un especialista",
+    "quoteTitle": "¿Ya tienes una cotización nuestra?",
+    "quoteText": "Si te enviamos un plan con su ID y monto, puedes liquidarlo en línea sin volver a escribirnos.",
+    "quoteCta": "Pagar cotización"
+  },
+  "contact": {
+    "kicker": "Contacto",
+    "title": "Platícanos qué proceso quieres liberar",
+    "lead": "Escríbenos y un especialista te responde dentro de un día hábil con una recomendación concreta.",
+    "emailLabel": "Escríbenos",
+    "phoneLabel": "Llámanos",
+    "hoursLabel": "Horario",
+    "formTitle": "Cuéntanos de tu operación",
+    "namePlaceholder": "Tu nombre",
+    "emailPlaceholder": "tu@empresa.com",
+    "phonePlaceholder": "55 0000 0000",
+    "companyPlaceholder": "Empresa (opcional)",
+    "messagePlaceholder": "¿Qué proceso te gustaría automatizar?",
+    "submit": "Enviar mensaje",
+    "sending": "Enviando…",
+    "success": "Te contactaremos dentro de un día hábil con una recomendación concreta.",
+    "successTitle": "Mensaje enviado",
+    "error": "No pudimos enviar el mensaje. Intenta de nuevo o escríbenos directamente.",
+    "privacyNote": "Al enviar aceptas nuestro aviso de privacidad."
+  },
+  "footer": {
+    "description": "Infraestructura de automatización empresarial con IA: clasificación de solicitudes, integración entre herramientas y orquestación de procesos internos. Cada servicio se entrega documentado y listo para operar.",
+    "servicesTitle": "Servicios",
+    "legalTitle": "Legal",
+    "contactTitle": "Contacto",
+    "catalog": "Catálogo completo",
+    "process": "Cómo opera",
+    "trust": "Señales de confianza",
+    "contact": "Contacto",
+    "privacy": "Aviso de Privacidad",
+    "terms": "Términos y Condiciones",
+    "refunds": "Política de Reembolsos",
+    "copyright": "© 2026 Red Innovatec — Automatización Empresarial con IA. Precios en MXN, IVA no incluido.",
+    "payments": "Pagos protegidos",
+    "made": "Ciudad de México"
+  },
+  "shop": {
+    "title": "Catálogo de servicios",
+    "lead": "Once sistemas de automatización empresarial con IA. Precios netos en MXN; el IVA (16%) se agrega en el checkout.",
+    "showing": "Mostrando los 11 resultados",
+    "sort": "Ordenar por",
+    "sortDefault": "Orden predeterminado",
+    "sortPriceAsc": "Precio: menor a mayor",
+    "sortPriceDesc": "Precio: mayor a menor",
+    "sortName": "Nombre A–Z",
+    "empty": "No encontramos servicios con ese criterio."
+  },
+  "product": {
+    "breadcrumb": "Catálogo",
+    "category": "Automatización empresarial",
+    "descriptionTitle": "Descripción",
+    "deliverablesTitle": "Entregables",
+    "resultTitle": "Resultado",
+    "relatedTitle": "Productos relacionados",
+    "quantity": "Cantidad",
+    "add": "Añadir al carrito",
+    "adding": "Añadiendo…",
+    "added": "Producto añadido al carrito",
+    "note": "Recibirás la documentación y el acompañamiento indicados en el alcance del servicio.",
+    "secure": "Compra protegida con Etomin.",
+    "net": "Precio neto + IVA",
+    "level": "Nivel",
+    "quoteNote": "Este servicio se cotiza a medida. Si ya recibiste una propuesta, puedes liquidarla en línea con su ID y monto.",
+    "customPrice": "A medida"
+  },
+  "cart": {
+    "title": "Carrito",
+    "empty": "Tu carrito está vacío.",
+    "emptyCta": "Volver al catálogo",
+    "product": "Producto",
+    "price": "Precio",
+    "qty": "Cantidad",
+    "total": "Total",
+    "remove": "Quitar",
+    "subtotal": "Subtotal",
+    "tax": "IVA (16%)",
+    "totalDue": "Total a pagar",
+    "checkout": "Continuar al pago",
+    "continue": "Seguir explorando",
+    "clear": "Vaciar carrito",
+    "netNote": "Los precios son netos. El IVA se calcula al finalizar.",
+    "summary": "Resumen del pedido",
+    "quoteItem": "Cotización",
+    "quoteNote": "Pago de cotización",
+    "itemsCount": "artículos"
+  },
+  "checkout": {
+    "title": "Finalizar compra",
+    "subtitle": "Completa tus datos y paga con tarjeta mediante Etomin.",
+    "contactTitle": "Datos de contacto",
+    "billingTitle": "Datos de facturación",
+    "cardTitle": "Tarjeta de crédito o débito",
+    "summaryTitle": "Tu pedido",
+    "firstName": "Nombre",
+    "lastName": "Apellidos",
+    "email": "Correo electrónico",
+    "phone": "Teléfono",
+    "address": "Dirección",
+    "address2": "Dirección (continuación)",
+    "city": "Ciudad",
+    "state": "Estado",
+    "postal": "Código postal",
+    "country": "País",
+    "countryMX": "México",
+    "company": "Empresa (opcional)",
+    "cardName": "Nombre en la tarjeta",
+    "cardNumber": "Número de tarjeta",
+    "expiry": "Vencimiento (MM/AA)",
+    "cvv": "CVC",
+    "cardNamePlaceholder": "Como aparece en la tarjeta",
+    "cardNumberPlaceholder": "0000 0000 0000 0000",
+    "expiryPlaceholder": "MM/AA",
+    "cvvPlaceholder": "123",
+    "pay": "Realizar el pedido",
+    "paying": "Procesando pago…",
+    "secure": "Conexión segura · Etomin",
+    "terms": "Al continuar aceptas los términos y la política de reembolsos.",
+    "quoteSummary": "Cotización",
+    "editCart": "Editar carrito",
+    "emptyCart": "No hay productos en el carrito.",
+    "emptyCta": "Ir al catálogo",
+    "cardNote": "No almacenamos los datos de tu tarjeta.",
+    "errorPayment": "No pudimos procesar el pago. Revisa los datos o intenta con otra tarjeta.",
+    "errorFields": "Revisa los campos marcados.",
+    "errorAmount": "El total debe ser mayor a cero.",
+    "errorConfig": "El pago en línea no está disponible en este momento. Escríbenos a support@redinnovatec.com.mx y lo resolvemos contigo.",
+    "successRedirect": "Pago aprobado. Preparando tu confirmación…",
+    "quoteRef": "ID de cotización",
+    "amount": "Monto",
+    "iva": "IVA (16%)",
+    "total": "Total a pagar",
+    "stepData": "Datos",
+    "stepPayment": "Pago",
+    "stepDone": "Confirmación"
+  },
+  "quote": {
+    "eyebrow": "Pago",
+    "title": "Paga tu cotización",
+    "lead": "¿Ya preparamos juntos tu propuesta? Captura el ID de cotización y el monto acordado para liquidarla con un pago seguro.",
+    "steps": [
+      "Ingresa el ID de cotización que te enviamos por correo.",
+      "Captura el monto acordado, tal como aparece en tu propuesta.",
+      "Continúa al pago seguro y recibe tu comprobante al instante."
+    ],
+    "name": "Nombre",
+    "email": "Correo",
+    "quoteId": "ID de Cotización",
+    "amount": "Monto a pagar (MXN)",
+    "namePlaceholder": "Tu nombre completo",
+    "emailPlaceholder": "tu@empresa.com",
+    "quoteIdPlaceholder": "COT-0000",
+    "amountPlaceholder": "0.00",
+    "amountNote": "El monto que captures no incluye IVA. Al procesar el pago se agrega el 16% del Impuesto al Valor Agregado.",
+    "continue": "Continuar al pago",
+    "back": "Volver al inicio",
+    "errorFields": "Completa todos los campos con un monto mayor a cero."
+  },
+  "success": {
+    "title": "Pago recibido",
+    "text": "Tu pedido fue procesado y el comprobante va en camino.",
+    "order": "Referencia",
+    "date": "Fecha",
+    "total": "Total pagado",
+    "email": "Correo",
+    "note": "Te enviamos la confirmación por correo. Un especialista se pondrá en contacto para coordinar la entrega.",
+    "back": "Volver al inicio",
+    "shop": "Seguir explorando",
+    "pending": "No encontramos un pedido reciente",
+    "pendingText": "Si acabas de pagar, revisa tu correo de confirmación. También puedes volver al catálogo para iniciar una compra.",
+    "pendingCta": "Ir al catálogo"
+  },
+  "legal": {
+    "updated": "Última actualización: 3 de diciembre de 2026.",
+    "privacy": {
+      "title": "Aviso de Privacidad",
+      "intro": "En Red Innovatec — Automatización Empresarial con IA protegemos los datos personales de quienes contratan nuestros servicios de automatización. Este aviso se emite en cumplimiento de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.",
+      "sections": [
+        {
+          "heading": "Responsable",
+          "body": [
+            "Red Innovatec, con domicilio en Av. Insurgentes Sur 1602, Piso 9, Col. Crédito Constructor, Benito Juárez, 03940, Ciudad de México, es responsable del tratamiento de sus datos personales. Para cualquier asunto relacionado puede escribir a support@redinnovatec.com.mx."
+          ]
+        },
+        {
+          "heading": "Datos que recabamos",
+          "body": [
+            "Recabamos datos de identificación y contacto como nombre, correo electrónico y teléfono; datos fiscales para facturación CFDI; y la información necesaria para diseñar y entregar el servicio contratado."
+          ]
+        },
+        {
+          "heading": "Finalidades",
+          "body": [
+            "Utilizamos sus datos para prestar y dar seguimiento a los servicios contratados, emitir comprobantes fiscales, brindar soporte y, en su caso, enviar información sobre nuestros servicios. No tratamos sus datos para finalidades distintas sin su consentimiento."
+          ]
+        },
+        {
+          "heading": "Transferencias",
+          "body": [
+            "No transferimos sus datos a terceros sin su consentimiento, salvo las transferencias previstas por la ley o las necesarias para procesar pagos a través de nuestra pasarela de pago."
+          ]
+        },
+        {
+          "heading": "Derechos ARCO",
+          "body": [
+            "Usted puede ejercer sus derechos de Acceso, Rectificación, Cancelación u Oposición, así como revocar su consentimiento, enviando una solicitud a support@redinnovatec.com.mx."
+          ]
+        },
+        {
+          "heading": "Cambios al aviso",
+          "body": [
+            "Cualquier modificación a este Aviso de Privacidad se publicará en esta misma página."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Términos y Condiciones",
+      "intro": "Estos términos regulan la contratación de los servicios ofrecidos por Red Innovatec a través de este sitio. Al realizar una compra, usted acepta estas condiciones.",
+      "sections": [
+        {
+          "heading": "Objeto",
+          "body": [
+            "Red Innovatec comercializa servicios de automatización empresarial con inteligencia artificial. Cada servicio publicado describe su alcance y los entregables incluidos. Son productos digitales y de consultoría; no implican envío físico."
+          ]
+        },
+        {
+          "heading": "Precios e impuestos",
+          "body": [
+            "Los precios se muestran en pesos mexicanos (MXN) como montos netos. Al precio publicado se le agrega el Impuesto al Valor Agregado (IVA) del 16% en el checkout. El comprobante fiscal se emite con los datos proporcionados por el cliente."
+          ]
+        },
+        {
+          "heading": "Proceso de compra y pago",
+          "body": [
+            "El pago se procesa a través de una pasarela segura. La contratación se considera confirmada una vez recibido el pago correspondiente. Red Innovatec puede cancelar pedidos con indicios de fraude o información incorrecta."
+          ]
+        },
+        {
+          "heading": "Entrega del servicio",
+          "body": [
+            "Tras confirmarse el pago, Red Innovatec contactará al cliente para iniciar la implementación y definir los tiempos de entrega de los entregables descritos en cada servicio."
+          ]
+        },
+        {
+          "heading": "Obligaciones del cliente",
+          "body": [
+            "El cliente se compromete a proporcionar la información y los accesos necesarios para la correcta prestación del servicio. Los retrasos derivados de la falta de información no son imputables a Red Innovatec."
+          ]
+        },
+        {
+          "heading": "Propiedad intelectual",
+          "body": [
+            "Las configuraciones, flujos y documentación entregados se licencian al cliente para su uso. La metodología y las herramientas propias de Red Innovatec permanecen como su propiedad intelectual."
+          ]
+        },
+        {
+          "heading": "Limitación de responsabilidad",
+          "body": [
+            "Red Innovatec no será responsable por daños indirectos derivados del uso de los sistemas entregados una vez transferidos al cliente y operados por éste."
+          ]
+        },
+        {
+          "heading": "Reembolsos",
+          "body": [
+            "Las condiciones de cancelación y reembolso se rigen por la Política de Reembolsos publicada en este sitio."
+          ]
+        },
+        {
+          "heading": "Contacto",
+          "body": [
+            "Dudas sobre estos términos: support@redinnovatec.com.mx · +52 55 8421 9036."
+          ]
+        }
+      ]
+    },
+    "refunds": {
+      "title": "Política de Reembolsos",
+      "intro": "En Red Innovatec buscamos que cada servicio cumpla con el alcance publicado. Esta política describe las condiciones de cancelación y reembolso.",
+      "sections": [
+        {
+          "heading": "Naturaleza de los servicios",
+          "body": [
+            "Nuestros servicios son de consultoría e implementación de automatizaciones a la medida. Por tratarse de trabajo personalizado, los reembolsos se rigen por el avance del proyecto al momento de la solicitud."
+          ]
+        },
+        {
+          "heading": "Cancelación antes del inicio",
+          "body": [
+            "Si solicita la cancelación antes de que iniciemos los trabajos de implementación, le reembolsamos el 100% del monto pagado."
+          ]
+        },
+        {
+          "heading": "Cancelación con trabajo en curso",
+          "body": [
+            "Hasta 25% de avance: reembolso del 75%.",
+            "Entre 25% y 50% de avance: reembolso del 50%.",
+            "Más del 50% de avance: no aplica reembolso, ya que el entregable se encuentra en fase final de producción.",
+            "El porcentaje de avance se determina con base en los entregables definidos para el servicio contratado."
+          ]
+        },
+        {
+          "heading": "Servicios entregados",
+          "body": [
+            "Una vez entregado y aceptado el servicio, no aplican reembolsos. Si detecta que un entregable no corresponde a lo descrito, cuenta con 7 días naturales para reportarlo y lo corregiremos sin costo."
+          ]
+        },
+        {
+          "heading": "Cómo solicitar un reembolso",
+          "body": [
+            "Envíe su solicitud a support@redinnovatec.com.mx indicando el número de pedido y el motivo. Responderemos en un plazo máximo de 5 días hábiles. Los reembolsos se realizan por el mismo medio de pago utilizado."
+          ]
+        }
+      ]
+    }
+  },
+  "emails": {
+    "contactAdminSubject": "[FWD] Nuevo mensaje de contacto — Red Innovatec",
+    "contactClientSubject": "Mensaje recibido — Red Innovatec",
+    "contactClientTitle": "Mensaje recibido",
+    "contactClientText": "Gracias por escribirnos. Un especialista te responderá dentro de un día hábil.",
+    "contactAdminTitle": "Nuevo mensaje de contacto",
+    "purchaseClientSubject": "Compra confirmada — Red Innovatec",
+    "purchaseAdminSubject": "[FWD] Nueva compra — Red Innovatec",
+    "purchaseClientTitle": "Compra confirmada",
+    "purchaseAdminTitle": "Nueva compra",
+    "purchaseText": "Recibimos tu pago y comenzaremos a coordinar la entrega.",
+    "orderSummary": "Resumen del pedido",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "tax": "IVA (16%)",
+    "transaction": "Transacción",
+    "customer": "Cliente",
+    "date": "Fecha",
+    "greeting": "Hola",
+    "thanks": "Gracias por confiar en Red Innovatec.",
+    "quote": "Cotización",
+    "items": "Productos",
+    "footer": "Red Innovatec · Automatización empresarial con IA",
+    "fields": {
+      "name": "Nombre",
+      "email": "Correo",
+      "phone": "Teléfono",
+      "company": "Empresa",
+      "message": "Mensaje"
+    }
+  },
+  "errors": {
+    "generic": "Ocurrió un error inesperado. Intenta de nuevo.",
+    "network": "No pudimos conectar con el servidor. Revisa tu conexión.",
+    "invalidEmail": "Ingresa un correo válido.",
+    "invalidCard": "El número de tarjeta no es válido.",
+    "invalidExpiry": "La fecha de vencimiento no es válida.",
+    "invalidCvv": "El CVC debe tener 3 o 4 dígitos.",
+    "required": "Completa este campo."
+  }
+}
