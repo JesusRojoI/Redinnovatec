@@ -44,7 +44,6 @@ export default function ProductCard({ product }: { product: Product }) {
             {product.title}
           </h3>
         </Link>
-        <p className="mt-2.5 line-clamp-2 text-sm leading-6 text-muted">{pick(product.tagline)}</p>
 
         <div className="mt-auto flex items-end justify-between gap-3 pt-6">
           <div>

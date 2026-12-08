@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { ArrowRight, Check, ChevronRight, Clock, FileText, Lock, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowRight, Check, ChevronRight, Lock, ShieldCheck, Sparkles } from "lucide-react";
 import { getRelated } from "@/lib/products";
 import type { Product } from "@/lib/types";
 import { useLanguage } from "./LanguageProvider";
@@ -125,18 +125,7 @@ export default function ProductView({ product }: { product: Product }) {
                 </span>
               </div>
 
-              <p className="mt-4 text-xs leading-5 text-muted">{raw.product.note}</p>
 
-              <div className="mt-7 grid gap-3 border-t border-ink/10 pt-5 sm:grid-cols-2">
-                <div className="flex items-start gap-2.5 text-xs text-muted">
-                  <FileText className="mt-0.5 h-4 w-4 shrink-0 text-brand" />
-                  {raw.catalog.lead}
-                </div>
-                <div className="flex items-start gap-2.5 text-xs text-muted">
-                  <Clock className="mt-0.5 h-4 w-4 shrink-0 text-brand" />
-                  {raw.team.bullets[2]}
-                </div>
-              </div>
             </Reveal>
           </div>
         </div>

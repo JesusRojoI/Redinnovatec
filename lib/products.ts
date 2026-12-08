@@ -18,7 +18,7 @@ export const products: Product[] = [
     },
     deliverables: [
       {
-        es: "Configuración de respuestas automáticas para hasta 10 mensajes base",
+        es: "Configuración de respuestas automáticas (hasta 10 mensajes base)",
         en: "Automatic replies configured for up to 10 base messages",
       },
       {
@@ -26,16 +26,16 @@ export const products: Product[] = [
         en: "Keyword-based activation rules",
       },
       {
-        es: "Redacción de respuestas optimizada para convertir",
+        es: "Texto de respuestas optimizado",
         en: "Conversion-oriented reply copywriting",
       },
       {
-        es: "Archivo de configuración listo para conectar con WhatsApp o redes",
+        es: "Archivo de configuración listo para integrar en WhatsApp o redes",
         en: "Configuration file ready to connect with WhatsApp or social channels",
       },
     ],
     result: {
-      es: "El negocio contesta de inmediato las consultas repetitivas y deja de depender de una persona para hacerlo.",
+      es: "El negocio responde de inmediato consultas repetitivas sin depender de una persona.",
       en: "The business immediately handles repetitive inquiries without depending on someone to type every reply.",
     },
   },
@@ -94,7 +94,7 @@ export const products: Product[] = [
         en: "Message classification flow",
       },
       {
-        es: "Categorías personalizadas (ventas, soporte, urgente)",
+        es: "Categorías personalizadas (ej. ventas, soporte, urgente)",
         en: "Custom categories (sales, support, urgent)",
       },
       {
@@ -107,7 +107,7 @@ export const products: Product[] = [
       },
     ],
     result: {
-      es: "Los mensajes dejan de llegar revueltos y se presentan ordenados por tipo.",
+      es: "Los mensajes dejan de llegar desordenados y se presentan organizados por tipo.",
       en: "Messages stop arriving as a pile and are presented in order by type.",
     },
   },
@@ -128,7 +128,7 @@ export const products: Product[] = [
     },
     deliverables: [
       {
-        es: "Secuencia automatizada de hasta 5 etapas",
+        es: "Secuencia de mensajes automatizados (hasta 5 etapas)",
         en: "Automated sequence of up to 5 stages",
       },
       {
@@ -136,7 +136,7 @@ export const products: Product[] = [
         en: "Customer follow-up flow",
       },
       {
-        es: "Plantillas de comunicación listas para usar",
+        es: "Plantillas de comunicación listas para uso",
         en: "Ready-to-use communication templates",
       },
       {
@@ -145,7 +145,7 @@ export const products: Product[] = [
       },
     ],
     result: {
-      es: "Cada cliente recibe seguimiento sin que el equipo tenga que escribirlo manualmente.",
+      es: "Los clientes reciben seguimiento sin que el negocio lo haga manualmente.",
       en: "Every customer receives follow-up without the team writing it by hand.",
     },
   },
@@ -170,11 +170,11 @@ export const products: Product[] = [
         en: "Smart capture form",
       },
       {
-        es: "Sistema de clasificación de prospectos",
+        es: "Sistema de clasificación de leads",
         en: "Lead classification system",
       },
       {
-        es: "Filtro de calidad de oportunidades",
+        es: "Filtro de calidad de prospectos",
         en: "Opportunity quality filter",
       },
       {
@@ -183,7 +183,7 @@ export const products: Product[] = [
       },
     ],
     result: {
-      es: "Solo los contactos con potencial comercial real llegan al equipo de ventas.",
+      es: "Solo los contactos con potencial comercial pasan al equipo de ventas.",
       en: "Only contacts with real commercial potential reach the sales team.",
     },
   },
@@ -221,7 +221,7 @@ export const products: Product[] = [
       },
     ],
     result: {
-      es: "La empresa cumple sus tareas a tiempo sin perseguir cada pendiente a mano.",
+      es: "La empresa ejecuta tareas a tiempo sin depender de seguimiento manual.",
       en: "The company completes tasks on time without chasing every item manually.",
     },
   },
@@ -242,7 +242,7 @@ export const products: Product[] = [
     },
     deliverables: [
       {
-        es: "Integración de 2 a 4 plataformas (CRM, correo, formularios)",
+        es: "Integración entre 2 a 4 plataformas (CRM, email, formularios, etc.)",
         en: "Integration of 2 to 4 platforms (CRM, email, forms)",
       },
       {
@@ -259,7 +259,7 @@ export const products: Product[] = [
       },
     ],
     result: {
-      es: "La información se mantiene actualizada en todos los sistemas, sin duplicidad.",
+      es: "La información se actualiza en todos los sistemas sin duplicidad.",
       en: "Information stays current across every system, with no duplication.",
     },
   },
@@ -280,7 +280,7 @@ export const products: Product[] = [
     },
     deliverables: [
       {
-        es: "Reglas basadas en el comportamiento del usuario",
+        es: "Reglas de comportamiento del usuario",
         en: "User behavior rules",
       },
       {
@@ -297,7 +297,7 @@ export const products: Product[] = [
       },
     ],
     result: {
-      es: "El sistema reacciona por sí solo al comportamiento de cada cliente.",
+      es: "El sistema reacciona automáticamente al comportamiento del cliente.",
       en: "The system reacts on its own to each customer's behavior.",
     },
   },
@@ -335,7 +335,7 @@ export const products: Product[] = [
       },
     ],
     result: {
-      es: "Todos los canales trabajan coordinados como una sola operación.",
+      es: "Todos los canales trabajan como un solo sistema.",
       en: "All channels work together as one operation.",
     },
   },
@@ -373,7 +373,7 @@ export const products: Product[] = [
       },
     ],
     result: {
-      es: "Los procesos internos avanzan de forma automática, coordinada y ordenada.",
+      es: "Los procesos internos se ejecutan de forma automática y ordenada.",
       en: "Internal processes run automatically, in a coordinated and orderly way.",
     },
   },
@@ -415,7 +415,7 @@ export const products: Product[] = [
       },
     ],
     result: {
-      es: "La empresa opera desde un sistema central que ejecuta y coordina sus decisiones operativas.",
+      es: "La empresa opera con un sistema central que ejecuta y coordina decisiones operativas.",
       en: "The company operates from a central system that executes and coordinates operational decisions.",
     },
   },
