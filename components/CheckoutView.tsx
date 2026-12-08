@@ -405,8 +405,6 @@ export default function CheckoutView() {
                 <div className="flex items-center gap-2">
                   <Image src="/visa.svg" alt="Visa" width={44} height={18} className={`h-4 w-auto object-contain transition ${brand && brand !== "visa" ? "opacity-35" : ""}`} />
                   <Image src="/mastercard.svg" alt="Mastercard" width={34} height={22} className={`h-6 w-auto object-contain transition ${brand && brand !== "mastercard" ? "opacity-35" : ""}`} />
-                  <span className="mx-1 h-5 w-px bg-ink/15" />
-                  <Image src="/etomin.svg" alt="Etomin" width={64} height={18} className="h-4 w-auto object-contain" />
                 </div>
               </div>
 
@@ -434,7 +432,6 @@ export default function CheckoutView() {
                   <Lock className="h-3.5 w-3.5 text-teal" />
                   {raw.checkout.secure}
                 </span>
-                <Image src="/secure.svg" alt="Pago seguro" width={26} height={26} className="h-6 w-auto object-contain" />
               </div>
 
               <p className="mt-3 text-[0.68rem] leading-5 text-muted">{raw.checkout.cardNote}</p>
@@ -517,10 +514,6 @@ export default function CheckoutView() {
             </button>
 
             <p className="mt-4 text-center text-[0.65rem] leading-5 text-paper/40">{raw.checkout.terms}</p>
-
-            <div className="mt-4 flex justify-center border-t border-white/10 pt-4">
-              <Image src="/secure.svg" alt="Pago seguro" width={34} height={34} className="h-8 w-auto object-contain" />
-            </div>
 
             <ul className="mt-4 space-y-2">
               {[raw.hero.badges[0], raw.hero.badges[1], raw.hero.badges[2]].map((badge) => (

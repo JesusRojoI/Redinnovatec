@@ -3,17 +3,20 @@ import Image from "next/image";
 const logos = [
   { src: "/visa.svg", alt: "Visa", width: 64, height: 24 },
   { src: "/mastercard.svg", alt: "Mastercard", width: 54, height: 34 },
-  { src: "/etomin.svg", alt: "Etomin", width: 86, height: 24 },
   { src: "/secure.svg", alt: "Pago seguro", width: 34, height: 34 },
 ];
 
 export default function PaymentLogos({
   variant = "light",
   withLabel = false,
+  showSecure = false,
 }: {
   variant?: "light" | "dark";
   withLabel?: boolean;
+  showSecure?: boolean;
 }) {
+  const visibleLogos = showSecure ? logos : logos.filter((logo) => logo.alt !== "Pago seguro");
+
   return (
     <div className="flex flex-wrap items-center gap-2">
       {withLabel ? (
@@ -25,7 +28,7 @@ export default function PaymentLogos({
           Pagos protegidos
         </span>
       ) : null}
-      {logos.map((logo) => (
+      {visibleLogos.map((logo) => (
         <span
           key={logo.src}
           className={`flex h-8 items-center justify-center rounded-lg border px-2 ${

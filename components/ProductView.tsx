@@ -146,8 +146,7 @@ export default function ProductView({ product }: { product: Product }) {
         <div className="container-x grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
           <Reveal>
             <p className="eyebrow">{raw.product.descriptionTitle}</p>
-            <h2 className="display mt-4 text-3xl sm:text-4xl">{raw.product.deliverablesTitle}</h2>
-            <p className="mt-3 max-w-md text-sm leading-7 text-muted">{raw.product.note}</p>
+            <p className="mt-4 max-w-md text-sm leading-7 text-muted sm:text-base">{pick(product.description)}</p>
             <div className="mt-6 rounded-2xl border border-ink/10 bg-white/45 p-5">
               <p className="text-[0.62rem] font-bold uppercase tracking-[0.16em] text-muted">
                 {raw.product.resultTitle}
@@ -157,7 +156,8 @@ export default function ProductView({ product }: { product: Product }) {
           </Reveal>
 
           <Reveal delay={1}>
-            <ul className="grid gap-3">
+            <h2 className="display text-2xl sm:text-3xl">{raw.product.deliverablesTitle}</h2>
+            <ul className="mt-4 grid gap-3">
               {product.deliverables.map((item, index) => (
                 <li
                   key={pick(item)}

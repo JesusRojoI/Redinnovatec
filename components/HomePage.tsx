@@ -17,7 +17,6 @@ import {
   ListFilter,
   Lock,
   Mail,
-  MapPin,
   MessageSquare,
   Phone,
   RotateCcw,
@@ -41,7 +40,7 @@ const recommendationSlugs = [
 ];
 
 export default function HomePage() {
-  const { t, raw, pick, money, lang } = useLanguage();
+  const { t, raw, pick, money } = useLanguage();
   const [processStep, setProcessStep] = useState(0);
   const [level, setLevel] = useState(0);
   const recommended = products.find((product) => product.slug === recommendationSlugs[level]) ?? products[0];
@@ -539,10 +538,10 @@ export default function HomePage() {
                       {raw.finalCta.primary}
                       <ArrowRight className="h-4 w-4" />
                     </Link>
-                    <Link href="#contacto" className="btn border border-white/20 text-paper hover:bg-white/10">
+                    <a href={`mailto:${raw.announcement.email}`} className="btn border border-white/20 text-paper hover:bg-white/10">
                       {raw.finalCta.secondary}
                       <ArrowUpRight className="h-4 w-4" />
-                    </Link>
+                    </a>
                   </div>
                 </div>
                 <div className="rounded-2xl border border-white/10 bg-white/[0.05] p-5 backdrop-blur-sm">
@@ -600,32 +599,7 @@ export default function HomePage() {
                     <span className="text-sm font-bold">{raw.announcement.phone}</span>
                   </span>
                 </a>
-                <div className="grid gap-3 sm:grid-cols-2">
-                  <div className="flex items-center gap-3 rounded-2xl border border-ink/10 bg-paper/70 p-4">
-                    <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-ember/15 text-ink">
-                      <Clock className="h-4 w-4" />
-                    </span>
-                    <div>
-                      <p className="text-[0.58rem] font-bold uppercase tracking-[0.14em] text-muted">
-                        {contact.hoursLabel}
-                      </p>
-                      <p className="text-xs font-semibold">{raw.announcement.hours}</p>
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-3 rounded-2xl border border-ink/10 bg-paper/70 p-4">
-                    <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-ink/5 text-ink">
-                      <MapPin className="h-4 w-4" />
-                    </span>
-                    <div>
-                      <p className="text-[0.58rem] font-bold uppercase tracking-[0.14em] text-muted">
-                        {lang === "es" ? "Oficina" : "Office"}
-                      </p>
-                      <p className="text-xs font-semibold">Ciudad de México</p>
-                    </div>
-                  </div>
-                </div>
               </div>
-
               <div className="mt-8 hidden items-center gap-3 text-xs text-muted md:flex">
                 <ShieldCheck className="h-4 w-4 text-teal" />
                 {t("common.taxNote")}

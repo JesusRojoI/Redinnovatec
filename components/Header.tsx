@@ -48,7 +48,6 @@ export default function Header() {
               {raw.announcement.email}
             </a>
           </div>
-          <span className="hidden text-paper/45 sm:block">{raw.announcement.hours}</span>
         </div>
       </div>
 

@@ -18,7 +18,7 @@ export default function Footer() {
             <Logo variant="light" />
             <p className="mt-6 max-w-sm text-sm leading-6 text-paper/60">{t("footer.description")}</p>
             <div className="mt-7">
-              <PaymentLogos variant="dark" withLabel />
+              <PaymentLogos variant="dark" withLabel showSecure />
             </div>
           </div>
 
